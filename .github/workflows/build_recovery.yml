@@ -48,7 +48,7 @@ jobs:
           source build/envsetup.sh
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
-          lunch twrp_r1q-eng
+          lunch twrp_r1q-userdebug
           mka recoveryimage -j$(nproc)
 
       - name: Upload Recovery Image
