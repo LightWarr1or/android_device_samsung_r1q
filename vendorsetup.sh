@@ -1,3 +1,1 @@
-COMMON_LUNCH_CHOICES := \
-    twrp_r1q-eng \
-    twrp_r1q-userdebug
+add_lunch_combo twrp_r1q-eng
