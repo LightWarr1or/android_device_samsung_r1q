@@ -1,1 +1,3 @@
-add_lunch_combo omni_r1q-eng
+COMMON_LUNCH_CHOICES := \
+    twrp_r1q-eng \
+    twrp_r1q-userdebug
